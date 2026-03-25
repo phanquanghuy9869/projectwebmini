@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="AppHost/AppHost.csproj" />
+  <Project Path="docker-compose.dcproj">
+    <Build />
+  </Project>
+  <Project Path="LMS.Api/LMS.Api.csproj" />
+</Solution>

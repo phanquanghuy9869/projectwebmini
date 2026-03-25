@@ -1,0 +1,58 @@
+{
+  // ── File Explorer & Search excludes ──────────────────────────────────────
+  "files.exclude": {
+    // .NET / Aspire
+    "**/bin": true,
+    "**/obj": true,
+    "**/.azure": true,
+    "**/.aspire": true,
+
+    // Node / pnpm / Turbo
+    "**/node_modules": true,
+    "**/.turbo": true,
+    "**/.pnpm-store": true,
+    "**/dist": true,
+    "**/.next": true,
+    "**/.cache": true,
+
+    // General
+    "**/.git": true,
+    "**/.vs": true,
+    "**/.DS_Store": true,
+    "**/coverage": true
+  },
+
+  // ── Search-only excludes (heavier list, won't hide from explorer) ─────────
+  "search.exclude": {
+    "**/bin": true,
+    "**/obj": true,
+    "**/node_modules": true,
+    "**/.turbo": true,
+    "**/dist": true,
+    "**/.next": true,
+    "**/coverage": true,
+    "**/*.min.js": true,
+    "**/*.map": true,
+    "**/.vs": true
+  },
+
+  // ── Watcher: stop VS Code re-indexing hot build output ───────────────────
+  "files.watcherExclude": {
+    "**/bin/**": true,
+    "**/obj/**": true,
+    "**/node_modules/**": true,
+    "**/.turbo/**": true,
+    "**/dist/**": true,
+    "**/.next/**": true,
+    "**/.cache/**": true,
+    "**/.vs/**": true
+  },
+
+  // ── IntelliSense: reduce C# background analysis scope ───────────────────
+  "dotnet.backgroundAnalysis.analyzerDiagnosticsScope": "openFiles",
+  "dotnet.backgroundAnalysis.compilerDiagnosticsScope": "openFiles",
+
+  // ── Optional: trim editor overhead ──────────────────────────────────────
+  "editor.minimap.enabled": false,
+  "breadcrumbs.enabled": false
+}

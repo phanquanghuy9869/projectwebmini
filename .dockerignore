@@ -1,0 +1,65 @@
+# Git
+**/.git
+**/.gitignore
+**/.gitattributes
+!**/.gitignore
+!.git/HEAD
+!.git/config
+!.git/packed-refs
+!.git/refs/heads/**
+
+# IDEs and Editors
+**/.vscode
+**/.vs
+**/.idea
+**/.classpath
+**/.project
+**/.settings
+**/.toolstarget
+**/*.swp
+**/*.swo
+
+# Environment
+**/.env
+**/.env.local
+**/.env.*.local
+
+# .NET specific
+**/bin
+**/obj
+**/*.*proj.user
+**/*.dbmdl
+**/*.jfm
+**/secrets.dev.yaml
+
+# Node/React/Next.js specific
+**/node_modules
+**/npm-debug.log
+**/yarn-error.log
+**/package-lock.json
+**/yarn.lock
+**/pnpm-lock.yaml
+**/.next
+**/out
+**/dist
+
+# Docker
+**/.dockerignore
+**/docker-compose*
+**/Dockerfile*
+**/azds.yaml
+
+# OS
+**/.DS_Store
+**/Thumbs.db
+**/*.log
+
+# Build and test artifacts
+**/coverage
+**/.nyc_output
+**/values.dev.yaml
+**/charts
+
+# Documentation
+LICENSE
+README.md
